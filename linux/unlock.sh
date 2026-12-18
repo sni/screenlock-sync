@@ -16,4 +16,9 @@ property() {
 case "$(property Type)" in x11|wayland) ;; *) exit 1 ;; esac
 [ "$(property Active)" = yes ] || exit 1
 
-exec loginctl "$action-session" "$session"
+loginctl "$action-session" "$session"
+
+hook="$HOME/bin/.unlock-post.sh"
+if [ "$action" = unlock ] && [ -x "$hook" ]; then
+    exec "$hook"
+fi
