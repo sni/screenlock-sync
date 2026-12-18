@@ -19,7 +19,7 @@ TARGET_USER="alice"
 action=${1-unlock}
 
 if [ -e ~/.screenlock-sync ]; then
-    source ~/.screenlock-sync
+    . ~/.screenlock-sync
 fi
 
 CMD="$TARGET_PATH/linux/$action.sh $TARGET_USER $action"
