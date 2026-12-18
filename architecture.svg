@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="286" viewBox="0 0 880 286" role="img" aria-labelledby="title desc">
+  <title id="title">Screen lock sync from macOS to Linux</title>
+  <desc id="desc">The macOS listener runs a script on lock or unlock. If MAC_IP matches a local address, SSH runs the Linux script. It verifies the configured user's active X11 or Wayland session on seat0 before applying the action with loginctl.</desc>
+  <style>
+    text { font: 16px Arial, sans-serif; fill: #34445c }
+    .host { font-size: 22px; font-weight: bold; fill: #fff }
+    .step { font-weight: bold; fill: #14243c }
+  </style>
+  <rect width="880" height="286" rx="16" fill="#eef3f9"/>
+  <g fill="#fff" stroke="#cfdae8">
+    <rect x="20" y="20" width="350" height="246" rx="12"/>
+    <rect x="510" y="20" width="350" height="246" rx="12"/>
+  </g>
+  <path fill="#2857ad" d="M20 74V32q0-12 12-12h326q12 0 12 12v42Z"/>
+  <path fill="#087568" d="M510 74V32q0-12 12-12h326q12 0 12 12v42Z"/>
+  <g fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round">
+    <rect x="45" y="37" width="26" height="17" rx="2"/>
+    <path d="M41 58h34"/>
+    <rect x="534" y="36" width="27" height="21" rx="3"/>
+    <path d="m539 42 5 5-5 5m8 0h8"/>
+  </g>
+  <text class="host" x="86" y="55">macOS</text>
+  <text class="host" x="576" y="55">Linux</text>
+  <path stroke="#c4d2e3" stroke-width="2" d="M50 104v112m490-112v112"/>
+  <g fill="#2857ad">
+    <circle cx="50" cy="104" r="6"/>
+    <circle cx="50" cy="160" r="6"/>
+    <circle cx="50" cy="216" r="6"/>
+  </g>
+  <text x="70" y="110" class="step">Screen locks or unlocks</text>
+  <text x="70" y="132">LaunchAgent runs listener.swift</text>
+  <text x="70" y="166" class="step">Run lock.sh or unlock.sh</text>
+  <text x="70" y="188">Read ~/.screenlock-sync</text>
+  <text x="70" y="222" class="step">Check MAC_IP</text>
+  <text x="70" y="244">Stop if empty or no local match</text>
+  <path d="M370 216h40V104h89" fill="none" stroke="#34445c" stroke-width="2.5"/>
+  <path d="M510 104l-14-7v14Z" fill="#34445c"/>
+  <text x="454" y="92" text-anchor="middle" class="step">SSH</text>
+  <g fill="#087568">
+    <circle cx="540" cy="104" r="6"/>
+    <circle cx="540" cy="160" r="6"/>
+    <circle cx="540" cy="216" r="6"/>
+  </g>
+  <text x="560" y="110" class="step">Run the matching Linux script</text>
+  <text x="560" y="132">Find the active session on seat0</text>
+  <text x="560" y="166" class="step">Verify the desktop session</text>
+  <text x="560" y="188">TARGET_USER on X11 or Wayland</text>
+  <text x="560" y="222" class="step">Apply the action with loginctl</text>
+  <text x="560" y="244">lock-session or unlock-session</text>
+</svg>

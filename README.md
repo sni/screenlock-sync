@@ -4,6 +4,12 @@ This tool mirrors macOS lock and unlock events to Linux over SSH.
 `loginctl` targets the configured user's active X11 or Wayland session on
 `seat0`.
 
+![macOS checks MAC_IP before sending a lock or unlock command over SSH. Linux verifies the active desktop session before running loginctl.](architecture.svg)
+
+## Installation
+
+Installation requires this repository checked out on Linux and Mac.
+
 ## Linux
 
 Clone the repo as the desktop account (`alice`).
