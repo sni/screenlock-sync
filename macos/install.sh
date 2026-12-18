@@ -3,7 +3,7 @@ set -eu
 
 cd "$(dirname "$0")"
 label=local.screenlock-sync
-dir="$HOME/Library/Application Support/screenlock-sync"
+dir="$(pwd)"
 plist="$HOME/Library/LaunchAgents/$label.plist"
 domain="gui/$(id -u)"
 
