@@ -18,9 +18,12 @@ TARGET_PATH="/home/alice/.screenlock-sync/"
 TARGET_USER="alice"
 action=${1-unlock}
 
-if [ -e ~/.screenlock-sync ]; then
-    . ~/.screenlock-sync
+if [ ! -e ~/.screenlock-sync ]; then
+    echo "ERROR: you must create a ~/.screenlock-sync file. See README.md"
+    exit 1
 fi
+
+. ~/.screenlock-sync
 
 CMD="$TARGET_PATH/linux/$action.sh $TARGET_USER $action"
 # command for debugging
